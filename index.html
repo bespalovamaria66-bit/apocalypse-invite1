@@ -1,0 +1,120 @@
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Конец света 2026 — приглашение в кино</title>
+  <!-- Google Fonts: апокалиптический гротеск + чистый sans-serif -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Staatliches&family=Roboto+Condensed:wght@400;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- Фоновые метеоры (пустые div для анимации) -->
+  <div class="meteor" style="left: 10%; animation-delay: 0s;"></div>
+  <div class="meteor" style="left: 30%; animation-delay: 2s;"></div>
+  <div class="meteor" style="left: 70%; animation-delay: 4s;"></div>
+  <div class="meteor" style="left: 85%; animation-delay: 1.5s;"></div>
+
+  <!-- Основной контейнер для контента поверх фона -->
+  <div class="site-container">
+    <header class="header" id="header">
+      <h1 class="main-title" id="mainTitle">Конец света 2026</h1>
+      <p class="subtitle">Пока Земля не раскололась… Приглашаю тебя в кино</p>
+      <div class="countdown" id="countdown">
+        <span class="countdown-item"><span id="days">00</span>д</span>
+        <span class="countdown-item"><span id="hours">00</span>ч</span>
+        <span class="countdown-item"><span id="minutes">00</span>м</span>
+        <span class="countdown-item"><span id="seconds">00</span>с</span>
+      </div>
+      <!-- 🆕 Персональный блок -->
+  <div class="personal-invite">
+    <p class="invite-text">Приглашаю тебя, <span id="guestNameDisplay">Мария</span>!</p>
+    <div class="invite-edit">
+  </div>
+    </header>
+
+    <nav class="nav">
+      <ul class="nav-list">
+        <li><a href="#trailer" class="nav-link">Трейлер</a></li>
+        <li><a href="#reviews" class="nav-link">Отзывы</a></li>
+        <li><a href="#facts" class="nav-link">Интересные факты</a></li>
+      </ul>
+    </nav>
+
+    <main>
+      <!-- Секция Трейлер -->
+      <section id="trailer" class="section">
+        <h2 class="section-title">Трейлер</h2>
+        <div class="trailer-screen">
+          <div class="screen-noise"></div>
+          <!-- Placeholder: вставьте реальную ссылку YouTube -->
+          <video width="100%" controls>
+  <source src="trailer.mp4" type="video/mp4">
+  Ваш браузер не поддерживает видео.
+        </video>
+        </div>
+      </section>
+
+      <!-- Секция Отзывы -->
+      <section id="reviews" class="section">
+        <h2 class="section-title">Отзывы</h2>
+        <div class="reviews-grid">
+          <article class="review-card">
+            <div class="review-text">«Самый зрелищный апокалипсис десятилетия! Землетрясения, цунами, огненные смерчи — визуальные эффекты поражают воображение.»</div>
+            <div class="review-author">— КиноПоиск</div>
+          </article>
+          <article class="review-card">
+            <div class="review-text">«Сердце замирает — конец света ещё никогда не был таким красивым. Райленд Грейс — новый герой нашего времени.»</div>
+            <div class="review-author">— Мир Фантастики</div>
+          </article>
+          <article class="review-card">
+            <div class="review-text">«Фильм держит в напряжении до последней секунды. А сцена падения Тау Кита просто разрывает мозг!»</div>
+            <div class="review-author">— IGN Russia</div>
+          </article>
+        </div>
+      </section>
+
+      <!-- Секция Интересные факты -->
+      <section id="facts" class="section">
+        <h2 class="section-title">Интересные факты</h2>
+        <div class="facts-list">
+          <div class="fact-item">
+            <button class="fact-header" aria-expanded="false">
+              Реальные прототипы катастроф
+              <span class="fact-arrow"></span>
+            </button>
+            <div class="fact-content">
+              <p>Для создания сценария консультанты использовали данные НАСА о потенциально опасных астероидах. Некоторые сцены разрушений основаны на реальных расчётах сейсмологов.</p>
+            </div>
+          </div>
+          <div class="fact-item">
+            <button class="fact-header" aria-expanded="false">
+              Секретный саундтрек
+              <span class="fact-arrow"></span>
+            </button>
+            <div class="fact-content">
+              <p>Композитор Ханс Циммер записал партитуру с использованием звуков настоящих землетрясений и сигналов из глубокого космоса, записанных радиотелескопами.</p>
+            </div>
+          </div>
+          <div class="fact-item">
+            <button class="fact-header" aria-expanded="false">
+              Камео известных учёных
+              <span class="fact-arrow"></span>
+            </button>
+            <div class="fact-content">
+              <p>В массовке лабораторных сцен снялись настоящие микробиологи и астрофизики, а один из диалогов Райленда написал нобелевский лауреат по физике.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <p>© 2026 Конец света. Приглашение создано в ожидании премьеры.</p>
+    </footer>
+  </div>
+
+  <script src="scripts.js"></script>
+</body>
+</html>
